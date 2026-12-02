@@ -1,0 +1,65 @@
+name: Weekly Content
+
+# UNTESTED on Claude. Run once by hand with workflow_dispatch and read the PR before enabling the cron.
+# Needs repo secret ANTHROPIC_API_KEY and Settings > Actions > General > Workflow permissions: read and write, allow Actions to create PRs.
+on:
+  # schedule:
+  #   - cron: "30 8 * * 4" # Thursday ~2:30am Denver (MDT). Uncomment after a green manual run.
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-content
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Get run date
+        id: rundate
+        run: echo "today=$(date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Install image renderer
+        run: pip install --quiet Pillow
+
+      - name: Run Claude content team
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          claude_args: >-
+            --model claude-sonnet-5-5
+            --max-turns 120
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Agent,Bash(python scripts/render-cover.py:*),Bash(python3 scripts/render-cover.py:*),Bash(date:*)"
+            --disallowedTools "Edit(.claude/**),Write(.claude/**),Edit(prompts/**),Write(prompts/**),Edit(CLAUDE.md),Write(CLAUDE.md),Edit(.github/**),Write(.github/**)"
+          prompt: |
+            Run /weekly-draft for ${{ steps.rundate.outputs.today }}. You are the orchestrator: follow prompts/orchestrate.md and delegate to the subagents in .claude/agents with the Agent tool, one at a time.
+            Output folder: drafts/${{ steps.rundate.outputs.today }}. 13 content files plus meta.json: research-brief.md, article-draft.md, note-1.md to note-5.md, visual-seed.md, cover.svg, cover.png, dm-pack.md, platform-brief.md.
+            Do not write image or video generator prompts. Do not edit .claude, prompts, CLAUDE.md, or workflows. Recommend changes in platform-brief.md only.
+            Do not run git push or open PRs: the workflow does that. Partial files beat no files.
+
+      - name: Open review PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_DATE: ${{ steps.rundate.outputs.today }}
+        run: |
+          set -e
+          if [ -z "$(git status --porcelain drafts BOARD.md MEMORY.md)" ]; then
+            echo "No draft files changed, no PR."; exit 1
+          fi
+          git config user.name "ceo-substack-bot"
+          git config user.email "ceo-substack-bot@users.noreply.github.com"
+          BR="claude/weekly-$RUN_DATE-${GITHUB_RUN_ID}"
+          git checkout -b "$BR"
+          git add drafts BOARD.md MEMORY.md
+          git commit -m "Weekly draft $RUN_DATE"
+          git push origin "$BR"
+          gh pr create --base main --head "$BR" --title "Weekly draft $RUN_DATE" --body "Cloud text lane output for $RUN_DATE. Review the 13 files in drafts/$RUN_DATE, then merge. Local visual lane runs after merge."

@@ -3,25 +3,34 @@
 Read To Do Today before starting any work. Move the card when done.
 
 ## Backlog
+- [ ] Blender: open Blender, start the MCP server (port 9876), run get_addon_status, record version (5.3 or newer needed for Gaussian splats)
+- [ ] Photo intake: Heber City office, Park City, Wasatch Back valley road, ridge vista, gym (spec in blender/README.md)
+- [ ] Face-route test: run the character-lock test matrix, log results in takes/takes.csv
+- [ ] Model bake-off: 3 test shots across 3 to 4 models, scored with video-qa-rubric
+- [ ] Decide Tuesday Walk-in setting now that the law office set is removed (default: Drive Home)
+- [ ] Test the Claude workflow: add ANTHROPIC_API_KEY secret, run weekly-content by hand, review the PR, then uncomment the cron
+- [ ] Disable or replace the old live daily-content workflow on JMO-CEO/ceo-substack when pushing (it still runs OpenCode and Gemini there)
+- [ ] Update README-PUSH.md and re-push the repo to JMO-CEO/ceo-substack
+- [ ] Decide fate of stale root-level .opencode, opencode.json, AGENT.md, AGENTS.md in JV OS (propose archive, Jared decides, never delete client_secret files)
 - [ ] Offer angle from top post (offer-playbook, weekly)
-- [ ] Auto post approved Notes (Make or other, only after manual rhythm proven, build nothing yet)
-- [ ] Host redirect jaredmoss.com/jv-os to /empire plus /jv-os/videos to /empire/videos (human, host or registrar)
+- [ ] Auto post approved Notes (only after manual rhythm proven, build nothing yet)
 - [ ] Beta onboarding pipeline checks (separate track, not weekly content)
 
 ## To Do Today
-- Morning review: merge the weekly draft PR, paste article plus drip Notes Mon to Fri manually
+- Review the Claude-native system: CLAUDE.md, .claude/agents, prompts/orchestrate.md, prompts/local-lane.md
+- Confirm EMPIRE_CTA_MODE in MEMORY.md (default soft)
 
 ## Doing in Actions
-- Weekly Content schedule live, cron Thursday 5pm Denver
+- Weekly Content: new Claude workflow written 2026-12-01, cron commented out until a manual run is green, not yet pushed
 
 ## In Review PR
-- 2026-09-18 Daily draft: article + 5 Notes + visual set + packs + meta (PR 1 on JMO-CEO/ceo-substack, merge to go live)
-- 2026-09-22 CEO REV1 run: article + 5 Notes + comic-pack + cover + packs + dm + research + platform + meta (drafts/2026-09-22, review-ready, post today)
+(none)
 
 ## Done Published
-- 2026-09-22 CEO article live: You Can't Build an Empire Alone, The Real Meaning of CEO. Article plus Note-1 posted. URL: https://jaredmoss.substack.com/p/you-cant-build-an-empire-alone-the. Finals: panels 1, 2, 5 locked. Panels 3, 4 still in progress. Composed social cards from Substack saved in finals as reference.
-- 2026-09-08 Park City spec draft (style anchor, pre-pipeline)
-- 2026-09-16 CEO meaning REV1 (style anchor, pre-pipeline)
-- 2026-09-18 Pipeline build v1: 7 agents, 2 commands, BOARD plus MEMORY plus routing, ceo-substack scaffold with daily workflow, prompts, cover template. Verified JSON, frontmatter, secret scan clean.
+- 2026-12-01 Agentic OS rebuild for Legacy Builder cinematic pivot: 11 agents, 14 skills, 4 commands, 3 runbooks, technique ledger, takes log. Noir and comic assets archived, not deleted.
+- 2026-12-01 Migrated OpenCode to Claude: .claude/agents (11), .claude/skills (17), .claude/commands (4), CLAUDE.md, claude-code-action workflow. Old files in archive/2026-12-opencode-retired.
+- 2026-10-01 Park City Showcase spec: 8,500 Visitors Missed the Real Story. https://jaredmoss.substack.com/p/park-city-showcase-spec-home-jv
+- 2026-09-22 CEO article live: You Can't Build an Empire Alone, The Real Meaning of CEO. https://jaredmoss.substack.com/p/you-cant-build-an-empire-alone-the
+- 2026-09-18 Pipeline build v1.
 
 Scoreboard: seats this week 0, drafts shipped this week 0, revenue this week $0. Founding 100 target equals roughly $250,000 to $400,000 ARR mix.

@@ -8,3 +8,6 @@ Top 3 images + top 3 videos win. Best source = highest mean of its 6.
 
 Files S01-S10 hold the copy paste prompts. scoreboard.html is the scorer.
 results.csv is the export template.
+
+
+Rotation by ISO week was retired 2026-12-01. This library is now a technique reference and a bake-off source (see .claude/skills/model-profiles). Score tests in takes/takes.csv with the video-qa-rubric skill.
