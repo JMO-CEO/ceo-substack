@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "week": 49,
+  "pillar": "self-improvement for executives",
+  "cta_mode": "soft",
+  "model_text": "claude-sonnet-5-5",
+  "note_day_map": {
+    "note-1.md": "Mon Slow Path",
+    "note-2.md": "Tue Walk-in",
+    "note-3.md": "Wed Turn",
+    "note-4.md": "Thu Guide",
+    "note-5.md": "Fri Your Name on It"
+  },
+  "buyer_types": {
+    "note-1.md": "Executive",
+    "note-2.md": "Director",
+    "note-3.md": "Director",
+    "note-4.md": "Intellectual",
+    "note-5.md": "Validator"
+  },
+  "word_counts": {
+    "article_body_approx": 1196,
+    "notes": [
+      101,
+      96,
+      83,
+      99,
+      99
+    ]
+  },
+  "sources": [
+    "https://www.bcg.com/publications/collections/the-insomnia-index-understanding-ceo-pressure",
+    "https://chiefexecutive.net/csuite-checkup-2026/"
+  ],
+  "scores": {
+    "research": 4,
+    "article": 4,
+    "note-1": 4,
+    "note-2": 4,
+    "note-3": 4,
+    "note-4": 4,
+    "note-5": 3
+  },
+  "gaps": [
+    "article-draft.md has a [JARED: ...] placeholder (real result after the drive home) that blocks publishing",
+    "Mayo/Chief Executive 53 vs 34 hours, 6.3 vs 5.0 stress came from a search snippet, verify before publishing",
+    "cover.png rendered in fallback font (Protest Guerrilla not installed in cloud), re-render locally",
+    "Substack top-posts track empty, no verifiable leaderboard",
+    "dm-pack.md post references are UNVERIFIED placeholders, names not confirmed rising"
+  ],
+  "status": "review-ready-with-gaps"
+}

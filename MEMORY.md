@@ -43,6 +43,7 @@ Jared flips this dial by editing the line above. Agents and the editor gate read
 ## Top hooks that worked
 * 2026-09-22: 5am garage plus 85 year old partner, CEO as Create Execute Optimize. PUBLISHED https://jaredmoss.substack.com/p/you-cant-build-an-empire-alone-the (saves and replies pending)
 * 2026-10-01: 8,500 Visitors Missed the Real Story, Park City spec JV. PUBLISHED https://jaredmoss.substack.com/p/park-city-showcase-spec-home-jv (saves and replies pending)
+* 2026-12-02: 34% of CEOs considered quitting (BCG) plus 85 year old partner, One Week Audit. DRAFT in review (not yet published)
 * (append one line per published draft: date, hook, saves or replies)
 
 ## Pipeline facts

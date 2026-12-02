@@ -24,7 +24,7 @@ Read To Do Today before starting any work. Move the card when done.
 - Weekly Content: new Claude workflow written 2026-12-01, cron commented out until a manual run is green, not yet pushed
 
 ## In Review PR
-(none)
+- 2026-12-02 Weekly draft (pillar self-improvement, week 49), branch claude/weekly-2026-12-02. Open items: [JARED:] placeholder in article, verify Mayo figures, re-render cover.png locally with Protest Guerrilla, fill DM post lines.
 
 ## Done Published
 - 2026-12-01 Agentic OS rebuild for Legacy Builder cinematic pivot: 11 agents, 14 skills, 4 commands, 3 runbooks, technique ledger, takes log. Noir and comic assets archived, not deleted.
