@@ -1,7 +1,7 @@
-# Platform prompt, Substack features brief
+# Platform prompt, Substack and Instagram features brief
 
-Goal: keep our pipeline ahead of the platform. Output is recommendations only. Never edit agents, skills, prompts, configs, or workflows in any run. Applying recommendations is a human decision on a later build.
+Goal: keep the pipeline ahead of the platforms. Output is recommendations only. Never edit agents, skills, prompts, configs, or workflows in any run.
 
 Steps, max 2 searches:
-1. Find what is new on Substack this week: Notes, video, paywalls, recommendations algorithm, editor, analytics, or policy changes affecting publishers.
-2. Write drafts/YYYY-MM-DD/platform-brief.md: each change in one line, then concrete recommendations for our agents, prompts, skills, or workflow steps, each tagged with the file it would touch and the expected effect.
+1. Find what is new this week on Substack (Notes, video, media tab, paywalls, recommendations, editor, analytics, policy) and on Instagram Reels (format, reach, AI labeling) that affects a publisher posting AI-assisted photoreal video.
+2. Write drafts/YYYY-MM-DD/platform-brief.md: each change in one line with a source URL, then concrete recommendations tagged with the file each would touch (for example skills/platform-specs) and the expected effect.

@@ -4,8 +4,12 @@
 *.pem
 *.key
 auth.json
-client_secret_*.json
-**/auth.json
 
-# Never commit local test renders. Finals live in drafts/YYYY-MM-DD/finals, working renders in tests/archive.
-prompts/cinematic/test/
+# Cinematic pivot 2026-12: private photos, renders, raw likeness refs, Blender backups. Public repo, never commit these.
+assets/private/
+blender/photos/
+blender/renders/
+blender/sets/*.blend1
+blender/sets/*.blend@
+*.blend1
+takes/media/

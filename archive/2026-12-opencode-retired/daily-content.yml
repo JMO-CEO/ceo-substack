@@ -1,0 +1,59 @@
+name: Weekly Content
+
+on:
+  schedule:
+    - cron: "30 8 * * 4" # Off-peak: ~2:30am Denver daylight (MDT), ~1:30am standard (MST). Low model latency plus fewer rate limit failures. Thursday drop still reviews same morning.
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-content
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set git identity
+        run: |
+          git config user.name "ceo-substack-bot"
+          git config user.email "ceo-substack-bot@users.noreply.github.com"
+
+      - name: Get run date
+        id: rundate
+        run: echo "today=$(date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Install image renderer
+        run: pip install --quiet Pillow
+
+      - name: Run OpenCode content team
+        uses: anomalyco/opencode/github@latest
+        env:
+          GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          model: google/gemini-3.5-flash-lite
+          use_github_token: true
+          prompt: |
+            Solo run in this repo, ONE session, never delegate, Task tool is disabled.
+            Date for this run: ${{ steps.rundate.outputs.today }}. Use folder drafts/${{ steps.rundate.outputs.today }}.
+            Follow prompts/orchestrate.md exactly, all phases inline: research, ideate, article, 5 Notes on the Mon to Fri guide arc, visual seed, cover, outreach drafts, platform brief, gate plus meta.
+            Output is 13 content files plus meta.json: research-brief.md, article-draft.md, note-1.md through note-5.md, visual-seed.md, cover.svg, cover.png, dm-pack.md, platform-brief.md.
+            Positioning is Legacy Builder: the audience is the hero, Jared is the guide. EMPIRE is a later CTA controlled by EMPIRE_CTA_MODE in MEMORY.md. If inputs/weekly-guide.md exists, use it to choose the pillar and angles.
+            Brand lock: Protest Guerrilla headlines only. Carter One and The Last Shuriken are banned. Black #000000, navy #0A0328, purple #7D12FF. Never hedge, never use em dashes, no emojis.
+            Do NOT write image or video generator prompts. visual-seed.md is text only: one visual metaphor, five one-line beat seeds, hero POV or guide or younger-self per beat. The local lane writes the prompts.
+            Quality gate: score research, article, and every Note 1 to 5. Rewrite anything below 3 once within the run, then ship the best and name remaining gaps in meta.json.
+            Never edit .opencode, skills, prompts, opencode.json, or workflow files. Recommend changes in platform-brief.md only.
+            Never push secrets, personal photos, or location photos. Work on the checked-out files; do not push directly. Partial files beat no files.
+
+      # Note: no separate PR step. The opencode CLI pushes branch
+      # opencode/dispatch-* and opens the review PR itself on every run.
+      # A backup PR step was removed after it turned green runs red.

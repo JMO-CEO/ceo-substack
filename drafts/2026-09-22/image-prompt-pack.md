@@ -1,4 +1,4 @@
-# Image prompt pack 2026-09-22
+# Image prompt pack 2026-09-22 - revised 2026-09-24
 
 Source: comic-pack.md panels staged from S09 3 point lighting. Style line is original high contrast black and white noir illustration, never name Sin City or any franchise. All panels square 1:1 for Notes unless noted. Text to image only, no reference photos attached. Brand overlay ends every prompt.
 
@@ -10,9 +10,9 @@ Hero from behind walking away, older partner small and distant ahead with briefc
 
 Sin City noir panel, Jared solo in long coat with purple lining as only spot color Electric Purple #7D12FF, warm amber key camera right 45 degrees, minimal fill with deep shadows, cool rim from behind left shoulder catching jaw edge, dark parking garage background, bowstring arrow glowing faint purple at his side, no text, no gore, exactly one spot color. Brand overlay EMPIRE black #000000 navy #0A0328 purple #7D12FF Protest Guerrilla only. No cigarettes, no alcohol, no vices of any kind.
 
-## 2 Tue Relator, Panel 2 Jared plus ally (REVISED v3, square 1:1, free text to image)
+## 2 Tue Relator, Panel 2 Jared plus ally (REVISED v3, square 1:1, free text to image - revised 2026-09-24)
 
-Original high contrast black and white noir illustration, square 1:1. Two shot in a snowy Park City office doorway at morning, snow falling outside. The hero investigator in a long solid black coat seen fully from behind, both shoulders square to camera, no profile sliver, no hat, short gray hair, thin Electric Purple #7D12FF edge glow on his coat lining seams only, glow stays narrow. Facing him is a veteran operator clearly in his late 50s with a warm kind smile, wearing a work coat with one small Gold #FFBD59 collar accent, holding out a standard letter size yellow envelope toward the hero. The envelope is normal size, never oversized. Grayscale skin, hair, and hands on both figures, no tint on any body part. Interior light neutral, never orange or brown. Feet in frame, soft shadows. No text, no words, no letters, no watermark, no gore, no cigarettes, no alcohol, no vices of any kind.
+Original high contrast black and white noir illustration, hand drawn ink style, never photorealistic, square 1:1, edge to edge, no border. Night snowy office doorway. Foreground left: hero investigator in solid black long coat seen from behind, shoulders square, no hat, short gray hair, thin Electric Purple #7D12FF seam light on coat only. Midground right: veteran operator in his late 50s with warm smile extends a small muted yellow envelope in one hand toward the hero, small Gold #FFBD59 collar dot as his only other color. Snow falling in the dark doorway behind them. Hard key camera left, deep shadows, grayscale people, neutral light never orange. Feet in frame. Do not render any text, logo, watermark, letters, numbers, or brand name. No gore, no cigarettes, no alcohol, no vices of any kind.
 
 ## 3 Wed Intellectual, Panel 3 proof object only (REVISED v3, square 1:1, free text to image)
 

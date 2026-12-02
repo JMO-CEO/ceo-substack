@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/render-cover.py:*)",
+      "Bash(python3 scripts/render-cover.py:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)",
+      "Bash(date:*)",
+      "mcp__blender__get_addon_status",
+      "mcp__blender__get_scene_info",
+      "mcp__blender__look"
+    ],
+    "deny": [
+      "mcp__blender__generate_3d",
+      "mcp__blender__generate_gaussian_world",
+      "mcp__blender__generate_image",
+      "mcp__blender__generate_video",
+      "Read(./assets/private/**)"
+    ]
+  }
+}
