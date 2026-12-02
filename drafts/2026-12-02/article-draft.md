@@ -36,7 +36,7 @@ I did not feel sorry for him. I felt the math.
 
 Forty-five years from where I stood, the same coat, the same posture, the same building. Decades of the same days, and the firm would hand the chair to the next person. I could see my own life from the outside for the first time, and the ending was already written.
 
-I will admit the part that does not flatter me. I stayed nine years before that day. Nobody forced me. I saw the partners at their desks the whole time. I knew what the senior seats looked like. I just did not look until one of them walked in wearing my suit.
+I will admit the part that does not flatter me. I stayed nine years before that day. Nobody forced me. I just did not look until one of them walked in wearing my suit.
 
 Most of us stay that long. Busy is a very effective way to avoid looking.
 
