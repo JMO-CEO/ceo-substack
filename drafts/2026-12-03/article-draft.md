@@ -72,7 +72,7 @@ Healthy bodies and minds are not a reward for success. They are part of it.
 
 The step: name the one thing you have been postponing. Write it in a single sentence. Then give it a date, an actual day on the calendar, not "soon" and not "after Q1."
 
-The payoff: the thing shrinks the moment it has a date. A postponed thing with no date is a weight you carry everywhere. A postponed thing with a date is a task. You may find it takes an afternoon. Most of them do.
+The payoff: the thing shrinks the moment it has a date. A postponed thing with no date is a weight you carry everywhere. A postponed thing with a date is a task. Most of them take an afternoon.
 
 People imagine the postponed thing is quitting, or moving, or starting a company. Sometimes it is. Often it is a phone call, a document, or a conversation you keep rehearsing in the car.
 
@@ -104,7 +104,7 @@ If this landed, subscribe. Every week I write about building your own legacy ins
 
 Jared
 
-P.S. You know the colleague who wears the same suit and the same slump by Thursday. Forward this to them. It might be the Monday they turn around.
+P.S. You know the colleague who wears the same suit and the same slump by Thursday. Forward this to them. Let it be the Monday they turn around.
 
 ---
 
