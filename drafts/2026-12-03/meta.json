@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-03",
+  "iso_week": 49,
+  "pillar": "self-improvement for executives",
+  "cta_mode": "soft",
+  "model": "claude-sonnet-5-5",
+  "title": "47.4% of Lawyers Screen High for Burnout. I Saw Why at 40.",
+  "title_alternates": ["The 85 Year Old Partner Who Made Me Drive Home", "You Are Building Someone Else's Legacy. Turn Around Today."],
+  "tags_suggested": ["career", "burnout", "executive leadership", "legacy"],
+  "note_day_map": {"note-1.md": "Mon Slow Path", "note-2.md": "Tue Walk-in", "note-3.md": "Wed Turn", "note-4.md": "Thu Guide", "note-5.md": "Fri Your Name on It"},
+  "primary_buyer_type": {"note-1.md": "Executive", "note-2.md": "Executive", "note-3.md": "Executive", "note-4.md": "Executive", "note-5.md": "Executive"},
+  "secondary_buyer_type": "Director",
+  "word_counts": {"article": 1269, "notes_chars": [325, 401, 332, 340, 344]},
+  "scores": {"research": 3, "article": 4, "notes": [4, 4, 4, 4, 4]},
+  "sources": [
+    "https://www.americanbar.org/news/abanews/aba-news-archives/2026/09/new-lawyer-mental-health-study",
+    "https://www.bcg.com/publications/collections/the-insomnia-index-understanding-ceo-pressure"
+  ],
+  "gaps": [
+    "ABA/Krill and BCG figures come from search summaries, pages not opened. Verify before publishing. 47.4% is in the headline and hook.",
+    "Research Track C (Substack tops) empty. No career-regret or partner-specific data.",
+    "dm-pack.md has zero DM drafts: rising leaderboard did not render, no names verified.",
+    "Article 'Specifics to add' (6 items) are Jared's to supply. Strip metadata lines mentioning EMPIRE before publishing.",
+    "Cover: no EMPIRE wordmark this week (no EMPIRE line). Subline renders in fallback sans, Montserrat not installed.",
+    "Note 2 is 401 chars, at the ideal limit, under the 600 max."
+  ],
+  "status": "review-ready"
+}
