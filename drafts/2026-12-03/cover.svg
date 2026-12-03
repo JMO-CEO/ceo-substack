@@ -13,8 +13,7 @@
   <rect width="1456" height="816" fill="#000000"/>
   <rect width="1456" height="816" fill="url(#glow)"/>
   <rect x="80" y="80" width="1296" height="656" rx="24" fill="#0A0328" stroke="#FFFFFF" stroke-opacity="0.1"/>
-  <text x="160" y="290" font-family="Protest Guerrilla, Impact, sans-serif" font-size="96" fill="#FFFFFF" letter-spacing="2">I DROVE HOME</text>
-  <text x="160" y="395" font-family="Protest Guerrilla, Impact, sans-serif" font-size="96" fill="#FFFFFF" letter-spacing="2">AT 40</text>
-  <text x="160" y="480" font-family="Montserrat, Arial, sans-serif" font-size="32" fill="#D0D2D8" letter-spacing="4">LEGACY BUILDER</text>
-  <text x="1456" y="700" text-anchor="end" font-family="Protest Guerrilla, Impact, sans-serif" font-size="64" fill="url(#empire)" letter-spacing="2" transform="translate(0,0)">EMPIRE&#160;</text>
+  <text x="160" y="330" font-family="Protest Guerrilla, Impact, sans-serif" font-size="130" fill="#FFFFFF" letter-spacing="2">I DROVE HOME</text>
+  <text x="160" y="470" font-family="Protest Guerrilla, Impact, sans-serif" font-size="130" fill="#FFFFFF" letter-spacing="2">AT 40</text>
+  <text x="160" y="560" font-family="Montserrat, Arial, sans-serif" font-size="32" fill="#D0D2D8" letter-spacing="4">LEGACY BUILDER</text>
 </svg>
