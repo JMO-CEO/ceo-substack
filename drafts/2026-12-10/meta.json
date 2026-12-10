@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-10",
+  "iso_week": 50,
+  "pillar": "real estate legacy building",
+  "cta_mode": "soft",
+  "note_day_map": {
+    "note-1.md": "Mon Slow Path",
+    "note-2.md": "Tue Walk-in",
+    "note-3.md": "Wed Turn",
+    "note-4.md": "Thu Guide",
+    "note-5.md": "Fri Your Name on It"
+  },
+  "buyer_type_per_note": {
+    "note-1.md": "Director",
+    "note-2.md": "Director",
+    "note-3.md": "Director",
+    "note-4.md": "Director",
+    "note-5.md": "Director"
+  },
+  "model": "claude-sonnet-5-5",
+  "word_counts": {
+    "article_body": 1059,
+    "notes": [
+      84,
+      73,
+      64,
+      64,
+      91
+    ]
+  },
+  "source_urls": [
+    "https://www.kpcw.org/park-city/2026-03-18/wasatch-back-real-estate-market-sees-record-5-75b-in-sales-in-2025",
+    "https://www.bisnow.com/news/national/multifamily/swi-group-brookfield-joint-venture-varia-us",
+    "https://www.multifamilydive.com/news/cortland-lasalle-udr-joint-venture/809386/",
+    "https://www.gibsondunn.com/three-transactions-in-one-navigating-operational-real-estate-investments/",
+    "https://irei.com/publications/article/co-investment-sentiment-real-estate-co-investment-is-growing-but-not-all-investors-are-on-board/",
+    "https://substack.com/top/business"
+  ],
+  "scores": {
+    "research": 3,
+    "article": 4,
+    "note-1": 4,
+    "note-2": 4,
+    "note-3": 4,
+    "note-4": 4,
+    "note-5": 4
+  },
+  "gaps": [
+    "Research: no Nov or Dec 2026 co-invest data, no named Utah JV deals, BHHS and Heber figures unverified and unused, no real estate Substack top list, deal dates for Brookfield/SWI and LaSalle/Cortland unconfirmed (not claimed).",
+    "Article: hook line 2 is an opinion stated as fact; see Specifics to add (8 items for Jared).",
+    "Notes: Note 4 uses a $50,000 co-invest as an illustration, not a sourced figure.",
+    "Platform: Substack late-2026 changes not found; Instagram Reels scope of 2026-12-02 AI label rule unverified.",
+    "DM pack: only 3 of 5 candidates, post lines at title level.",
+    "Editor subagent was not run; the orchestrator ran the gate checks itself (13 files present, no em dashes, emojis, placeholders or hedge words, CTA matches soft mode, Mon to Thu notes carry no link)."
+  ],
+  "status": "review-ready"
+}

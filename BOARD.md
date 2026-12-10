@@ -24,7 +24,7 @@ Read To Do Today before starting any work. Move the card when done.
 - Weekly Content: new Claude workflow written 2026-12-01, cron commented out until a manual run is green, not yet pushed
 
 ## In Review PR
-(none)
+- Weekly draft 2026-12-10 (real estate legacy, Park City Made $5.75B. Who Kept It?) on branch claude/weekly-2026-12-10
 
 ## Done Published
 - 2026-12-01 Agentic OS rebuild for Legacy Builder cinematic pivot: 11 agents, 14 skills, 4 commands, 3 runbooks, technique ledger, takes log. Noir and comic assets archived, not deleted.
