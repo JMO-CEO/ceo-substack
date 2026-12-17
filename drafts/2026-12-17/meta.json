@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "iso_week": 51,
+  "pillar": "Tech (the data and the spreadsheet)",
+  "cta_mode": "soft",
+  "model": "claude-sonnet-5-5",
+  "title": "Heber City Jumped 47% in One Month. Read the Spreadsheet.",
+  "note_day_map": {
+    "note-1.md": "Mon Slow Path",
+    "note-2.md": "Tue Walk-in",
+    "note-3.md": "Wed Turn",
+    "note-4.md": "Thu Guide",
+    "note-5.md": "Fri Your Name on It"
+  },
+  "primary_buyer_type": {
+    "note-1.md": "Intellectual",
+    "note-2.md": "Executive",
+    "note-3.md": "Director",
+    "note-4.md": "Intellectual",
+    "note-5.md": "Director",
+    "article": "Intellectual"
+  },
+  "word_counts": {"article_body": 1146, "notes_chars": [317, 327, 298, 301, 453]},
+  "scores": {"research": 3, "article": 4, "note-1": 4, "note-2": 4, "note-3": 4, "note-4": 4, "note-5": 4},
+  "sources": [
+    "https://bestutahrealestate.com/utah/heber-city/market-stats/2026-04",
+    "https://insideparkcityrealestate.com/july-2026-market-update-august-events/",
+    "https://townlift.com/2026/09/summit-county-home-prices-fall-but-most-renters-remain-priced-out/",
+    "https://crewai.com/ai-agent-survey"
+  ],
+  "gaps": [
+    "Substack tops track returned nothing ranked (UNVERIFIED).",
+    "No December 2026 AI adoption survey found, newest item Sept 2026. Zapier 88% figure conflicts across page versions, not used.",
+    "Heber April 2026 figures come from a stats site, not primary. Jared should confirm a primary source before publishing.",
+    "Q3 2026 county medians not confirmed.",
+    "dm-pack.md is template drafts only, names and posts UNVERIFIED, leaderboard could not be read.",
+    "Article Specifics to add section lists personal details only Jared can supply.",
+    "Cover subline falls back to system sans because Montserrat is not installed here. EMPIRE wordmark is low contrast on the navy card."
+  ],
+  "status": "review-ready"
+}
