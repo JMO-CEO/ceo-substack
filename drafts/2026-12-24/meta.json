@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-24",
+  "week": 52,
+  "pillar": "self-improvement for executives",
+  "cta_mode": "soft",
+  "model": "claude-sonnet-5-5",
+  "title": "I Watched an 85 Year Old Partner Walk In. I Drove Home.",
+  "note_day_map": {"note-1.md": "Mon Slow Path", "note-2.md": "Tue Walk-in", "note-3.md": "Wed Turn", "note-4.md": "Thu Guide", "note-5.md": "Fri Your Name on It"},
+  "buyer_type_per_note": {"note-1.md": "Executive", "note-2.md": "Executive", "note-3.md": "Executive", "note-4.md": "Executive", "note-5.md": "Executive"},
+  "word_counts": {"article_body": 1022, "article_file": 1669, "notes_characters": [267, 270, 258, 309, 214]},
+  "sources": [
+    "https://www.bcg.com/publications/collections/the-insomnia-index-understanding-ceo-pressure",
+    "https://www.industryweek.com/talent/news/55332891/dhr-global-83-of-workers-report-experiencing-some-degree-of-burnout",
+    "https://news.bgov.com/bloomberg-law-analysis/analysis-tips-for-new-lawyers-to-maximize-time-for-well-being",
+    "https://www.stantonchase.com/insights/blog/executive-resilience-over-the-holidays-what-c-suite-leaders-told-us-about-stress-burnout-and-switching-off",
+    "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+  ],
+  "scores": {"research": 3, "article": 4, "notes": [4, 4, 4, 4, 4], "dm_pack": 2},
+  "gaps": [
+    "Substack track: no post-level weekly tops, leaderboard only",
+    "No Utah proof (not needed for this pillar)",
+    "ABA lawyer study decimals and BCG 645 CEO figure unverified, left out of article",
+    "dm-pack.md is skeletons only: rising leaderboard did not render, no writers verified",
+    "Platform brief built from search snippets, primary sources not retrieved",
+    "Article needs real details from Jared (see Specifics to add). Delete that section before publishing",
+    "Gate was a scripted check (file presence, em dash, emoji, hedge, EMPIRE scan, word count) run by the orchestrator, editor subagent not run"
+  ],
+  "status": "review-ready"
+}
