@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-31",
+  "iso_week": 53,
+  "pillar": "real estate legacy building",
+  "cta_mode": "soft",
+  "note_day_map": {
+    "note-1.md": "Mon Slow Path",
+    "note-2.md": "Tue Walk-in",
+    "note-3.md": "Wed Turn",
+    "note-4.md": "Thu Guide",
+    "note-5.md": "Fri Your Name on It"
+  },
+  "primary_buyer_type": {
+    "note-1.md": "Director",
+    "note-2.md": "Director",
+    "note-3.md": "Director",
+    "note-4.md": "Director",
+    "note-5.md": "Director"
+  },
+  "model_id": "claude-sonnet-5-5",
+  "word_counts": {
+    "article": 1489,
+    "notes": [
+      95,
+      112,
+      103,
+      110,
+      124
+    ]
+  },
+  "sources": [
+    "https://www.kpcw.org/park-city/2026-03-18/wasatch-back-real-estate-market-sees-record-5-75b-in-sales-in-2025",
+    "https://www.rclco.com/publication/real-estate-co-investment-what-participants-are-saying/",
+    "https://www.cbre.com/insights/reports/2026-north-american-investor-intentions-survey",
+    "https://bestutahrealestate.com/utah/heber-city/market-stats/2026-10",
+    "https://voltagedm.substack.com/p/how-to-invest-in-real-estate-without"
+  ],
+  "scores": {
+    "research": 4,
+    "article": 4,
+    "notes": [
+      4,
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "gaps": [
+    "Fed SCF primary and year-end Wasatch County median not verified",
+    "RCLCO and CBRE read from summaries only",
+    "No verified Substack weekly top list",
+    "DM targets: rising status and recent post titles unverified",
+    "Article needs Jared's real deal specifics (see Specifics to add)",
+    "Editor subagent gate not run; orchestrator ran mechanical checks only (file presence, em dash, emoji, hedge, CTA link count)",
+    "Article CBRE paragraph contains one unsourced inference"
+  ],
+  "status": "review-ready"
+}
